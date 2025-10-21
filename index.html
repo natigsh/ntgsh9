@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NatigSh</title>
+    <link rel="stylesheet" href="./static/css/style.css">
+    <link rel="stylesheet" href="./static/css/scroll.css">
+    <link rel="stylesheet" href="./static/css/light-theme-root.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+
+<body>
+
+    <section class="nav">
+        <div class="leftNav">
+            <div class="navItem home active">
+                <i class="fa-solid fa-house"></i>
+                <span class="navItemName">Ana Səhifə</span>
+            </div>
+        </div>
+        
+        <div class="rightNav">
+            <p class="navItem homeRight ">Ana Səhifə</p>
+            <p class="navItem about ">Haqqında</p>
+            <p class="navItem skills">Bacarıqlar</p>
+            <p class="navItem projects">Layihə</p>
+            <p class="navItem contactMe">Əlaqə</p>
+            
+            <button id="themeBtn" class="theme-toggle navItem">
+                <span class="toggle-icon"></span>
+            </button>
+
+            <div class="rightNavIcon">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </section>
+
+    <section class="homePage">
+        <p class="nameHeader">
+            Salam, mən Natiq
+            <i class="fa-solid fa-hand-spock"></i>
+        </p>
+        <p class="myWorkName">
+            Fullstack developer
+        </p>
+        <p class="nameText">
+            Full Stack Developer kimi məqsədim — hər layihədə kod keyfiyyətini, performansı və dizayn uyumunu bir araya
+            gətirməkdir.
+        </p>
+        <div class="buttons">
+            <a href="./static/pdf/mycv.pdf" class="myCv" download="Mr Natig's Cv"> Mənim CV-im </a>
+        </div>
+    </section>
+
+    <section class="aboutPage">
+        <div class="aboutCon">
+            <div class="leftAbout">
+                <p class="aboutHeader">
+                    Haqqımda :
+                </p>
+                <p class="aboutMeText">
+                    Mən Kompüter Elmləri üzrə təhsil alıram və veb proqramlaşdırmaya xüsusi marağım var.
+                    Frontend və backend texnologiyaları ilə müasir, səliqəli və funksional interfeyslər hazırlayıram...
+                </p>
+                <div class="moreButton">
+                    Daha çox...
+                </div>
+            </div>
+            <div class="rightAbout">
+                <img src="./static/img/profile_.jpg" alt="">
+            </div>
+        </div>
+        <div class="aboutPopUpCon">
+            <div class="aboutPopUp">
+                <img src="./static/img/profile_.jpg" alt="">
+                <p class="aboutMeText">
+                    Mən Kompüter Elmləri üzrə təhsil alıram və veb proqramlaşdırmaya xüsusi marağım var.
+                    Frontend və backend texnologiyaları ilə müasir, səliqəli və funksional interfeyslər hazırlayıram.
+                    HTML, CSS, SCSS, Bootstrap, JavaScript, React, Node.js və MongoDB kimi dillər və framework-lərlə
+                    işləmə
+                    təcrübəm var.
+                    Git/GitHub, Vercel və Netlify kimi platformalarda layihələrin idarə olunması və yerləşdirilməsi üzrə
+                    praktiki bacarığa sahibəm.
+                    Bundan əlavə, RESTful API-lərin inteqrasiyası, responsiv dizaynların hazırlanması və verilənlər
+                    bazalarının strukturlaşdırılması sahəsində biliklərim var.
+                <div class="exitAboutPopUp">
+                    <i class="fa-solid fa-xmark"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="skillsPage">
+        <p class="skillsHeader">Bacarıqlarım :</p>
+        <div class="skillsBox">
+            <div class="skillCard">
+                <div class="skillIcon htmlIcon">
+                    <ion-icon name="logo-html5"></ion-icon>
+                </div>
+                <div class="skillName">
+                    HTML
+                </div>
+            </div>
+            <div class="skillCard">
+                <div class="skillIcon cssIcon">
+                    <ion-icon name="logo-css3"></ion-icon>
+                </div>
+                <div class="skillName">
+                    CSS3
+                </div>
+            </div>
+            <div class="skillCard">
+                <div class="skillIcon jsIcon">
+                    <ion-icon name="logo-javascript"></ion-icon>
+                </div>
+                <div class="skillName">
+                    JavaScript
+                </div>
+            </div>
+            <div class="skillCard">
+                <div class="skillIcon tsIcon">
+                    <img src="./static/img/typescript.png" alt="">
+                </div>
+                <div class="skillName">
+                    TypeScript
+                </div>
+            </div>
+            <div class="skillCard">
+                <div class="skillIcon bootstrapIcon">
+                    <img src="./static/img/bootstrap.png" alt="">
+                </div>
+                <div class="skillName">
+                    Bootstrap
+                </div>
+            </div>
+            <div class="skillCard">
+                <div class="skillIcon sassIcon">
+                    <ion-icon name="logo-sass"></ion-icon>
+                </div>
+                <div class="skillName ">
+                    Sass
+                </div>
+            </div>
+            <div class="skillCard">
+                <div class="skillIcon reactIcon">
+                    <ion-icon name="logo-react"></ion-icon>
+                </div>
+                <div class="skillName">
+                    React
+                </div>
+            </div>
+            <div class="skillCard">
+                <div class="skillIcon nodeJSIcon">
+                    <ion-icon name="logo-nodejs"></ion-icon>
+                </div>
+                <div class="skillName">
+                    Node.js
+                </div>
+            </div>
+            <div class="skillCard">
+                <div class="skillIcon mongoIcon">
+                    <ion-icon name="leaf-outline"></ion-icon>
+                </div>
+                <div class="skillName">
+                    Mongo DB
+                </div>
+            </div>
+            <div class="skillCard">
+                <div class="skillIcon pythonIcon">
+                    <ion-icon name="logo-python"></ion-icon>
+                </div>
+                <div class="skillName">
+                    Python(basic)
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="projectsPage">
+        <div class="projectHeader">Layihələrim :</div>
+        <div class="prjectBox">
+            <div class="projectCard">
+                <div class="prjectImg">
+                    <img src="./static/img/azerbaijan.png" alt="">
+                </div>
+                <p class="projectName">Bayrağ oyunu</p>
+                <p class="projectTxt">Sadə HTML5 və CSS3 dizaynı və JS funksiyasi ilə yazılıb. Oyunun db-i yoxdur.
+                    oynanılan və daxil olan isdifadəçilər yaddaşda qalmır.
+                </p>
+                <div class="button">
+                    <button><a href="https://natigsh-game.vercel.app" target="_blank">Oyna</a></button>
+                </div>
+            </div>
+            <div class="projectCard">
+                <div class="prjectImg">
+                    <img src="./static/img/project.png" alt="">
+                </div>
+                <p class="projectName">Layihə</p>
+                <p class="projectTxt">
+                    Kurs tərəfindən verilən layihədir. TeamLeader seçim sayəsində mən olmuşam. Bu layihə Html5, Css3 və
+                    kiçik Js(kiçik hissəsi)-lə yazılmışdır.
+                </p>
+                <div class="button">
+                    <button><a href="https://tganteam.vercel.app" target="_blank">Daxil ol</a></button>
+                </div>
+            </div>
+            <div class="projectCard">
+                <div class="prjectImg">
+                    <img src="./static/img/partners.png" alt="">
+                </div>
+                <p class="projectName">Qrupla birgə layihə</p>
+                <p class="projectTxt">
+                    Kurs tərəfindən verilən layihədir və qrupca işlənmişdir. Layihə Html5, Css3 və
+                    kiçik Js(kiçik hissəsi)-lə yazılmışdır. Bu layihənin bir hissəsini mən yazmışam.
+                </p>
+                <div class="button">
+                    <button><a href="https://sportsite-eight.vercel.app" target="_blank">Daxil ol</a></button>
+                </div>
+            </div>
+            <div class="projectCard">
+                <div class="prjectImg">
+                    <img src="./static/img/portfolio.png" alt="">
+                </div>
+                <p class="projectName">İlk portfoliom</p>
+                <p class="projectTxt">
+                    Html və Css-lə yazılmışdır. Layihə örgənmək üçün yazılmışdır. Bu layihədə responsivlik, solidbar və
+                    login/registr hissələrinin yazılışı yoxlanılmışdır.
+                </p>
+                <div class="button">
+                    <button><a href="https://natigsh.vercel.app" target="_blank">Daxil ol.</a></button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="contactMePage">
+        <div class="contactMeCon">
+            <div class="contactMeHeader">
+                Mənimlə əlaqə :
+            </div>
+            <div class="contactMeText">
+                <p>
+                    Əlaqə saxlamaqdan məmnun olaram<i class="fa-solid fa-face-smile"></i>.
+                    Aşağıda whatsapp və email ünvanlarım qeyd olunub. Whatsapp üzərindən, email üzərindən vəya form
+                    üzərindən əlaqə saxlaya bilərik<i class="fa-solid fa-face-smile-beam"></i>.
+                    Təşəkkürlər...
+                </p>
+            </div>
+            <p class="whatsapOrEmailHeader">
+                Whatsapp və ya Email üzərindən
+            </p>
+            <div class="whatsappButton">
+                <div class="whatsapps">
+                    <p><i class="fa-brands fa-whatsapp"></i> Whatsapp üzərindən</p>
+                    <i class="fa-solid fa-chevron-down"></i>
+                </div>
+                <div class="hiddenButtonsW">
+                    <a href="https://wa.me/994775880226" target="_blank">+(994)77-588-0226</a>
+                    <a href="https://wa.me/994559960609" target="_blank">+(994)55-996-0609</a>
+                </div>
+            </div>
+
+            <div class="emailButton">
+                <div class="emails">
+                    <p><i class="fa-solid fa-envelope"></i> Email üzərindən</p>
+                    <i class="fa-solid fa-chevron-down"></i>
+                </div>
+                <div class="hiddenButtonsE">
+                    <a href="mailto:thntg0906@gmail.com">thntg0906@gmail.com</a>
+                    <a href="mailto:natiq.shukurov23@gmail.com">natiq.shukurov23@gmail.com</a>
+                </div>
+            </div>
+
+            <form action="">
+                <p class="formHeader">Form üzərindən </p>
+                <input type="text" class="nameInput" placeholder="Adınız...">
+                <input type="email" class="emailInput" placeholder="Mailiniz...">
+                <textarea name="" id="" class="contactMeMessage" placeholder="Mesajınız..."></textarea>
+                <button class="send"><span>Göndər</span><i class="fa-solid fa-paper-plane"></i></button>
+            </form>
+        </div>
+    </section>
+
+
+    <section class="footer">
+        <div class="footerCon">
+            <p class="footerHeader">FullStack Developer<i class="fa-solid fa-laptop-code"></i></p>
+            <div class="footerHeaderName">
+                NatigShukurov
+            </div>
+            <p class="sosialConHeader">Sosial şəbəkələrim<i class="fa-solid fa-globe"></i></p>
+            <div class="sosialCon">
+                <div class="sosialİtem">
+                    <div class="sosialIcon"><ion-icon name="logo-instagram"></ion-icon></div>
+                    <a href="#" class="sosialName">İnstagram</a>
+                </div>
+                <div class="sosialİtem">
+                    <div class="sosialIcon"><ion-icon name="logo-facebook"></ion-icon></div>
+                    <a href="#" class="sosialName">Facebook</a>
+                </div>
+                <div class="sosialİtem">
+                    <div class="sosialIcon"><ion-icon name="logo-linkedin"></ion-icon></div>
+                    <a href="#" class="sosialName">Linkedin</a>
+                </div>
+                <div class="sosialİtem">
+                    <div class="sosialIcon"><ion-icon name="logo-github"></ion-icon></div>
+                    <a href="#" class="sosialName">Git/Github</a>
+                </div>
+            </div>
+
+        </div>
+        <div class="copyRightCon">
+            &copy;natigshukurov9
+        </div>
+
+    </section>
+
+
+    <div class="upArrow">
+        <i class="fa-solid fa-plane-up"></i>
+    </div>
+    <script src="./static/js/main.js"></script>
+</body>
+
+</html>

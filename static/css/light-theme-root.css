@@ -1,0 +1,97 @@
+.theme-toggle {
+    width: 55px;
+    height: 28px;
+    border-radius: 20px;
+    background-color: var(--color-border);
+    border: 1.5px solid var(--color-dark-green);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 3px;
+    transition: all 0.4s ease;
+    position: relative;
+    box-shadow: 0 0 6px var(--color-shadow);
+}
+
+.theme-toggle .toggle-icon {
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background-color: var(--color-text-primary);
+    background-image: url('https://cdn-icons-png.flaticon.com/512/6714/6714978.png'); /* 🌙 icon */
+    background-size: 60%;
+    background-repeat: no-repeat;
+    background-position: center;
+    transition: all 0.4s ease;
+}
+
+.theme-toggle:hover {
+    border-color: var(--color-green);
+    box-shadow: 0 0 10px var(--color-green);
+}
+
+body.light-mode .theme-toggle {
+    background-color: var(--color-bg-card);
+    border-color: var(--color-blue);
+    justify-content: flex-end;
+    box-shadow: 0 0 6px var(--color-blue);
+}
+
+body.light-mode .theme-toggle .toggle-icon {
+    background-color: var(--color-btn-text);
+    background-image: url('https://cdn-icons-png.flaticon.com/512/869/869869.png'); /* ☀️ icon */
+}
+
+@keyframes toggleSlide {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(24px); }
+}
+
+body.light-mode .theme-toggle .toggle-icon {
+    animation: toggleSlide 0.4s ease forwards;
+}
+.theme-toggle::before {
+  display: none !important;
+  content: none !important;
+}
+
+
+
+
+.light-mode {
+    --pop-up-bg: #c9d4dbd8;
+
+    --color-bg-dark: #bfc8d4;
+    --color-bg-card: #adb9c6;
+    --color-border: #8a97a8;
+
+    --color-text-primary: #0f172a;
+    --color-text-secondary: #1e293b;
+    --color-heading: #1d4ed8;
+    --color-accent: #2563eb;
+
+    --color-blue: #3b82f6;
+    --color-red: #e63946;
+    --color-green: #059669;
+    --color-dark-green: #047857;
+    --color-light-green: #34d399;
+
+    --color-highlight: rgba(0, 0, 0, 0.05);
+    --color-shadow: rgba(0, 0, 0, 0.2);
+    --color-btn-text: #e8ecf1;
+
+    --light-bg: #c8d1dc;
+    --card-bg-light: #b8c2cf;
+    --card-bg-mid: #a8b3c2;
+    --text-main: #0f172a;
+    --text-muted: #334155;
+    --highlight-green: #16a34a;
+    --highlight-green-hover: #15803d;
+    --accent-blue: #2563eb;
+    --accent-red: #dc2626;
+    --accent-green: #059669;
+    --shadow-dark: rgba(0, 0, 0, 0.25);
+    --sass-color: #b1618e;
+}
+
